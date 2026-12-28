@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+chroma_creativity/
+chroma_db/
+.pytest_cache/
